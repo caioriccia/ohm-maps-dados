@@ -5,8 +5,8 @@
     "quantidade": 18921,
     "geradoEm": "2026-10-06T13:43:38Z",
     "meta": {
-        "sha256": "573468e5cc6ef976529a5506cacb95b8a270863c62dc19c114c835a27128227d",
-        "bytes": 2328
+        "sha256": "d1a664033c976e14d790a9d8acccfd0dea1bf275cb00f7038c6340f5465b7f79",
+        "bytes": 2325
     },
     "fontes": {
         "pardal": {
@@ -18,7 +18,7 @@
         "antt": {
             "data": "2026-07-28T11:00:20.906492",
             "sha256": "a5d2b6facc9eed86a88c94bfa7870a31576db2b832daf0f664802497e60cf17d",
-            "situacao": "reaproveitada",
+            "situacao": "atualizada",
             "copiaDe": "2026-10-14"
         },
         "cetsp": {

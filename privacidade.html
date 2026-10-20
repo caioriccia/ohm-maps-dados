@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de Privacidade — Ohm Maps</title>
+<style>
+  :root { color-scheme: light; }
+  body { margin: 0; background: #f7f8fa; color: #1b1f24; font: 17px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+  main { max-width: 42rem; margin: 0 auto; padding: 2.5rem 1.25rem 4rem; }
+  h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 .25rem; }
+  h2 { font-size: 1.2rem; margin: 2.2rem 0 .5rem; padding-top: .4rem; border-top: 1px solid #dfe3e8; }
+  p, li { margin: .5rem 0; }
+  ul { padding-left: 1.3rem; }
+  a { color: #1a5fd0; }
+  .meta { color: #5b6570; font-size: .95rem; }
+  table { border-collapse: collapse; width: 100%; font-size: .95rem; margin: .8rem 0; }
+  th, td { text-align: left; vertical-align: top; padding: .55rem .6rem; border: 1px solid #dfe3e8; background: #fff; }
+  th { background: #eef1f5; }
+  .tabela { overflow-x: auto; }
+</style>
+</head>
+<body>
+<main>
+<h1>Política de Privacidade — Ohm Maps</h1>
+<p class="meta">Última atualização: 19 de outubro de 2026 · Aplicativo Android <strong>Ohm Maps</strong> (com.ohmmaps.app)</p>
+
+<p>O Ohm Maps é um aplicativo de navegação para carros elétricos: mostra rotas, estima o consumo de bateria, indica carregadores e avisa de radares. Este texto explica, sem rodeio, que dados o aplicativo usa, para quê, com quem eles passam e o que você pode fazer a respeito.</p>
+
+<h2>Resumo</h2>
+<ul>
+  <li>Não há conta, cadastro, login, anúncios nem venda de dados.</li>
+  <li>O desenvolvedor <strong>não tem servidor</strong> que receba os seus dados. Seus destinos, favoritos, viagens e carro ficam só no seu aparelho.</li>
+  <li>Para funcionar, o aplicativo envia a sua localização e o que você busca a serviços de terceiros (mapas, rotas, trânsito, carregadores, altitude). A lista completa está abaixo.</li>
+  <li>A coleta de dados de uso (telemetria) do SDK do Mapbox está <strong>desligada</strong> no aplicativo. O Mapbox ainda recebe o que o mapa e a rota precisam para funcionar, como a seção 3 descreve.</li>
+</ul>
+
+<h2>1. Quem é o responsável</h2>
+<p>Desenvolvedor individual (pessoa física). Contato para qualquer assunto de privacidade: <strong>caiostarcraft@gmail.com</strong>.</p>
+
+<h2>2. Dados que o aplicativo usa e para quê</h2>
+<div class="tabela"><table>
+<tr><th>Dado</th><th>Para quê</th><th>Fica onde</th></tr>
+<tr><td><strong>Localização precisa</strong> (GPS), com o aplicativo aberto ou com a notificação de navegação/radares ativa</td><td>Mostrar você no mapa, guiar a rota, calcular consumo, alertar radares e limites de velocidade, achar carregadores próximos</td><td>Lida no aparelho. Trechos (origem, destino, ponto atual ou área do mapa) vão aos serviços da seção 3 quando necessário para o recurso</td></tr>
+<tr><td><strong>Buscas</strong> de endereços e lugares</td><td>Sugerir e encontrar destinos</td><td>Texto da busca e a sua posição aproximada vão ao Mapbox. O histórico (recentes) fica só no aparelho</td></tr>
+<tr><td><strong>Destinos, favoritos, Casa e Trabalho, viagens planejadas e histórico de viagens</strong></td><td>Atalhos, plano de recarga, resumo e aprendizado de consumo</td><td>Só no armazenamento do aparelho</td></tr>
+<tr><td><strong>Carro escolhido, nível de bateria que você digita, preferências</strong></td><td>Estimar autonomia e energia na chegada</td><td>Só no aparelho</td></tr>
+<tr><td><strong>Endereço IP e dados técnicos de conexão</strong></td><td>Inevitáveis em qualquer requisição de internet</td><td>Recebidos pelos provedores da seção 3</td></tr>
+<tr><td><strong>Link compartilhado do Google Maps</strong> (quando você compartilha um lugar para o Ohm Maps)</td><td>Descobrir as coordenadas do lugar</td><td>O aplicativo abre o link curto no Google para ler o destino; nada é guardado</td></tr>
+</table></div>
+<p>O aplicativo <strong>não</strong> pede a permissão de localização em segundo plano. A localização continua sendo lida com a tela apagada apenas quando há navegação em andamento ou o recurso “radares ativos” está ligado; nesses casos aparece uma notificação permanente, que você pode encerrar (botão “Parar”). O aplicativo não coleta contatos, fotos, microfone, câmera nem identificadores de publicidade.</p>
+
+<h2>3. Com quem os dados são compartilhados</h2>
+<p>Cada provedor abaixo recebe só o necessário para a função indicada e trata os dados segundo a própria política.</p>
+<div class="tabela"><table>
+<tr><th>Provedor</th><th>Função</th><th>O que recebe</th><th>Política</th></tr>
+<tr><td>Mapbox Inc.</td><td>Mapa, rotas, guiagem por voz, trânsito, busca de endereços e lugares, altitude do terreno</td><td>Posição, origem e destino das rotas, texto das buscas, área do mapa visível, IP; identificador aleatório de cobrança (ver abaixo)</td><td><a href="https://www.mapbox.com/legal/privacy">mapbox.com/legal/privacy</a></td></tr>
+<tr><td>TomTom International BV</td><td>Tempo de chegada com trânsito; carregadores e disponibilidade</td><td>Coordenadas de origem e destino da rota; coordenadas da área onde se procuram carregadores; IP</td><td><a href="https://www.tomtom.com/privacy/">tomtom.com/privacy</a></td></tr>
+<tr><td>Open Charge Map</td><td>Base aberta de carregadores</td><td>Coordenadas da área onde se procuram carregadores; IP</td><td><a href="https://openchargemap.org/site/privacy">openchargemap.org/site/privacy</a></td></tr>
+<tr><td>Open-Meteo</td><td>Altitude do terreno ao longo da rota (reserva do Mapbox)</td><td>Coordenadas de pontos da rota; IP</td><td><a href="https://open-meteo.com/en/terms">open-meteo.com/en/terms</a></td></tr>
+<tr><td>GitHub (repositório público de dados de radares)</td><td>Baixar a lista atualizada de radares, no máximo uma vez a cada 24 horas</td><td>Só o IP e o pedido do arquivo; nenhuma localização</td><td><a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a></td></tr>
+<tr><td>Google (Android Auto, Google Maps)</td><td>Exibição no carro; leitura de link compartilhado</td><td>No Android Auto, o aplicativo roda no celular e o Google exibe a tela no carro, conforme a política do Google</td><td><a href="https://policies.google.com/privacy">policies.google.com/privacy</a></td></tr>
+</table></div>
+<p><strong>Telemetria do Mapbox.</strong> O SDK do Mapbox tem uma coleta opcional de eventos anônimos de uso e de localização, usada para melhorar mapas. O Ohm Maps a <strong>desliga</strong> toda vez que abre, e o controle de atribuição do mapa não oferece religá-la: esses eventos não são enviados. O que continua indo ao Mapbox é o inerente ao serviço de mapas e rotas (posição, origem e destino das rotas, buscas, área visível, IP), mais um identificador aleatório de cobrança que o SDK envia para contar usuários ativos, como o Mapbox descreve na política dele. Nada disso é vinculado a nome, e-mail ou conta, porque o aplicativo não tem conta.</p>
+<p>Não vendemos dados, não os usamos para publicidade e não os compartilhamos com ninguém além dos provedores acima.</p>
+
+<h2>4. Segurança</h2>
+<p>Todas as comunicações com os provedores usam HTTPS. Os dados guardados no aparelho ficam na área privada do aplicativo, que outros aplicativos não leem, e o backup automático do Android está desligado para eles.</p>
+
+<h2>5. Por quanto tempo guardamos</h2>
+<ul>
+  <li><strong>No aparelho:</strong> até você apagar. Desinstalar o aplicativo ou usar “Limpar dados” nas configurações do Android apaga tudo. Dentro do aplicativo você também pode remover favoritos, recentes e viagens.</li>
+  <li><strong>Com o desenvolvedor:</strong> nada é guardado, pois não há servidor nem conta.</li>
+  <li><strong>Com os provedores:</strong> segundo as políticas deles, que não controlamos.</li>
+</ul>
+
+<h2>6. Seus direitos (LGPD)</h2>
+<p>Pela Lei nº 13.709/2018 você pode pedir confirmação de tratamento, acesso, correção, anonimização, eliminação, portabilidade e informação sobre o compartilhamento, além de revogar o consentimento. Como o desenvolvedor não guarda dados seus, o caminho mais direto é apagar os dados no aparelho. Para dados que estejam com um provedor, procure-o pelos links da seção 3, ou escreva para <strong>caiostarcraft@gmail.com</strong> e ajudaremos a encaminhar. Você também pode reclamar à Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<p>A base legal é o seu consentimento, dado ao aceitar a permissão de localização, e a execução do serviço que você pediu (navegar). Você pode revogar a permissão a qualquer momento nas configurações do Android; sem ela, o aplicativo não consegue guiar.</p>
+
+<h2>7. Crianças</h2>
+<p>O aplicativo é para motoristas e não se dirige a menores de 13 anos.</p>
+
+<h2>8. Fontes de dados e atribuições</h2>
+<p>Mapas © Mapbox e colaboradores do <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> (a tela “Licenças e atribuições” do aplicativo traz o crédito completo e o link “Improve this map”). Carregadores: TomTom e <a href="https://openchargemap.org/">Open Charge Map</a> (licença CC BY 4.0). Altitude: Mapbox e <a href="https://open-meteo.com/">Open-Meteo</a>. Radares: dados públicos de órgãos de trânsito, consolidados em um repositório aberto. Fonte tipográfica Inter (SIL OFL).</p>
+
+<h2>9. Mudanças nesta política</h2>
+<p>Se o aplicativo passar a tratar dados de outra forma, esta página será atualizada, com nova data no topo, antes da mudança chegar ao aplicativo.</p>
+
+<h2>10. Contato</h2>
+<p><strong>caiostarcraft@gmail.com</strong></p>
+</main>
+</body>
+</html>

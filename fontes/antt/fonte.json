@@ -1,10 +1,10 @@
 {
-    "url": "https://dados.antt.gov.br/dataset/79d287f4-f5ca-4385-a17c-f61f53831f17/resource/64044fcf-756e-4fd1-9cb2-a6037785829d/download/dados-dos-radares6_2026.csv",
-    "data": "2026-10-14",
-    "ultimaModificacao": "2026-07-28T11:00:20.906492",
+    "url": "https://dados.antt.gov.br/dataset/79d287f4-f5ca-4385-a17c-f61f53831f17/resource/a4b3efa6-55ae-408e-a583-52ddf34e4caf/download/dados-dos-radares10_2026.csv",
+    "data": "2026-11-09",
+    "ultimaModificacao": "2026-11-03T18:05:22.924596",
     "principal": "radares.csv",
-    "sha256": "a5d2b6facc9eed86a88c94bfa7870a31576db2b832daf0f664802497e60cf17d",
+    "sha256": "9d5dfb7f46b082a0e8987c3ca2702cc4bceb48636b959084571ca1c705003f3f",
     "arquivos": {
-        "radares.csv": "a5d2b6facc9eed86a88c94bfa7870a31576db2b832daf0f664802497e60cf17d"
+        "radares.csv": "9d5dfb7f46b082a0e8987c3ca2702cc4bceb48636b959084571ca1c705003f3f"
     }
 }

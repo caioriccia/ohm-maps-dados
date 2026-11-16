@@ -1,24 +1,24 @@
 {
     "formato": 1,
-    "sha256": "fb742c13b2adf6139d49167195ea2e3af9b4dd4fe1c6be9d8be7474697a27313",
-    "bytes": 476752,
-    "quantidade": 19864,
-    "geradoEm": "2026-11-08T15:46:58Z",
+    "sha256": "7bd5c5caa7407b6fe29cf2f22b656b273acdfc32af9de3b8fcd7b783f2568334",
+    "bytes": 475816,
+    "quantidade": 19825,
+    "geradoEm": "2026-11-15T14:47:26Z",
     "meta": {
-        "sha256": "26bf8b8fb0036084b9ab71cb36fdca615e39284d85779eecc899d1a80e98b20a",
-        "bytes": 2326
+        "sha256": "4f9abfd6dfd49e1fc541cfac3d2311a8899ab969cb32b22bfc60e310d319043d",
+        "bytes": 2329
     },
     "fontes": {
         "pardal": {
-            "data": "2026-11-08T15:46:58Z",
-            "sha256": "24549db7f3163b1d2c8ad63ff3f5d8c1c498a1ed264ebc3b9f0fa6d3f5aa99c8",
+            "data": "2026-11-15T14:47:26Z",
+            "sha256": "9e91bca9089f6fd41cfe57971e3819697c06125320aa0b68b80c8e68d88b3f92",
             "situacao": "atualizada",
-            "copiaDe": "2026-11-09"
+            "copiaDe": "2026-11-16"
         },
         "antt": {
             "data": "2026-11-03T18:05:22.924596",
             "sha256": "9d5dfb7f46b082a0e8987c3ca2702cc4bceb48636b959084571ca1c705003f3f",
-            "situacao": "atualizada",
+            "situacao": "reaproveitada",
             "copiaDe": "2026-11-09"
         },
         "cetsp": {

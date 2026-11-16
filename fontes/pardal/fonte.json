@@ -1,11 +1,11 @@
 {
     "url": "https://raw.githubusercontent.com/Murkiriel/pardal/main/brasil/radares.csv",
-    "data": "2026-11-09",
+    "data": "2026-11-16",
     "ultimaModificacao": null,
     "principal": "radares.csv",
-    "sha256": "24549db7f3163b1d2c8ad63ff3f5d8c1c498a1ed264ebc3b9f0fa6d3f5aa99c8",
+    "sha256": "9e91bca9089f6fd41cfe57971e3819697c06125320aa0b68b80c8e68d88b3f92",
     "arquivos": {
-        "radares.csv": "24549db7f3163b1d2c8ad63ff3f5d8c1c498a1ed264ebc3b9f0fa6d3f5aa99c8",
-        "catalogo.json": "56a026d0978635b1d1afee4647c0609e341a53d9f29e508be2e8ddd14e5e4248"
+        "radares.csv": "9e91bca9089f6fd41cfe57971e3819697c06125320aa0b68b80c8e68d88b3f92",
+        "catalogo.json": "3eb562595b8a7ce39c54242c27be108e5f3b80dd7690c27ce28903bd51e6e9ca"
     }
 }

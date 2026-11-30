@@ -1,13 +1,13 @@
 {
-    "geradoEm": "2026-11-23T09:46:24Z",
+    "geradoEm": "2026-11-29T16:23:26Z",
     "fontes": {
         "pardal": {
             "url": "https://raw.githubusercontent.com/Murkiriel/pardal/main/brasil/radares.csv",
-            "sha256": "f129ff8f319bf8ec99ec652f5255ca348e4b67587cf2b5c85bf016c0ba522555",
-            "builtAt": "2026-11-23T09:46:24Z",
-            "linhas": 20714,
+            "sha256": "d7f23e86b7d5d5fb1827a5a8bfe6b0ea39ca21f2f2a38a0bf92736a37b4b751c",
+            "builtAt": "2026-11-29T16:23:26Z",
+            "linhas": 20707,
             "situacao": "atualizada",
-            "copiaDe": "2026-11-23"
+            "copiaDe": "2026-11-30"
         },
         "antt": {
             "url": "https://dados.antt.gov.br/dataset/79d287f4-f5ca-4385-a17c-f61f53831f17/resource/a4b3efa6-55ae-408e-a583-52ddf34e4caf/download/dados-dos-radares10_2026.csv",
@@ -29,39 +29,39 @@
         }
     },
     "contagens": {
-        "total": 19728,
+        "total": 19723,
         "porTipo": {
-            "VELOCIDADE": 18395,
+            "VELOCIDADE": 18383,
             "LOMBADA": 206,
-            "SEMAFORO": 709,
-            "TRECHO": 418,
+            "SEMAFORO": 717,
+            "TRECHO": 417,
             "FAIXA_ONIBUS": 0,
             "RODIZIO": 0,
             "PARADA_FAIXA": 0
         },
         "porFonte": {
-            "OSM": 9639,
-            "PARDAL_ORGAO": 7192,
-            "ANTT": 1177,
+            "OSM": 9664,
+            "PARDAL_ORGAO": 7197,
+            "ANTT": 1178,
             "CET_SP": 872,
-            "DNIT": 1386,
-            "INMETRO": 2607
+            "DNIT": 1381,
+            "INMETRO": 2578
         },
-        "comLimite": 15660,
-        "comSentido": 3315,
-        "trechos": 418
+        "comLimite": 15650,
+        "comSentido": 3320,
+        "trechos": 417
     },
     "fusao": {
-        "pardal": 19785,
+        "pardal": 19796,
         "anttAtivas": 1254,
-        "anttCasadas": 980,
-        "anttNovas": 274,
-        "anttSentidoPreenchido": 108,
+        "anttCasadas": 995,
+        "anttNovas": 259,
+        "anttSentidoPreenchido": 114,
         "cetLinhas": 877,
         "cetGeocodificadas": 676,
         "cetCasadas": 309,
-        "dedupRemovidos": 331,
+        "dedupRemovidos": 332,
         "dedupMantidosSemSentido": 1105,
-        "total": 19728
+        "total": 19723
     }
 }

@@ -1,19 +1,19 @@
 {
     "formato": 1,
-    "sha256": "66a8be4eb70c8c95a6591b4cd3234a4151b085db63e7aa48b13c10a15042657d",
-    "bytes": 473488,
-    "quantidade": 19728,
-    "geradoEm": "2026-11-23T09:46:24Z",
+    "sha256": "faf685c1ccc5a940db7c5fe4548f2c81f02c6afed5b8a08269603532107240ff",
+    "bytes": 473368,
+    "quantidade": 19723,
+    "geradoEm": "2026-11-29T16:23:26Z",
     "meta": {
-        "sha256": "f7d895380f01275a847830b7e27fa63675a7d26790d3658f80647cee60f47424",
+        "sha256": "ad9bad018ce2100fd0fdeb53585dd647ed807c5c1677aeef85d2da5822d052ae",
         "bytes": 2329
     },
     "fontes": {
         "pardal": {
-            "data": "2026-11-23T09:46:24Z",
-            "sha256": "f129ff8f319bf8ec99ec652f5255ca348e4b67587cf2b5c85bf016c0ba522555",
+            "data": "2026-11-29T16:23:26Z",
+            "sha256": "d7f23e86b7d5d5fb1827a5a8bfe6b0ea39ca21f2f2a38a0bf92736a37b4b751c",
             "situacao": "atualizada",
-            "copiaDe": "2026-11-23"
+            "copiaDe": "2026-11-30"
         },
         "antt": {
             "data": "2026-11-03T18:05:22.924596",

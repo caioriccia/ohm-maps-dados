@@ -1,20 +1,20 @@
 {
-    "geradoEm": "2026-11-29T16:23:26Z",
+    "geradoEm": "2026-12-06T16:25:18Z",
     "fontes": {
         "pardal": {
             "url": "https://raw.githubusercontent.com/Murkiriel/pardal/main/brasil/radares.csv",
-            "sha256": "d7f23e86b7d5d5fb1827a5a8bfe6b0ea39ca21f2f2a38a0bf92736a37b4b751c",
-            "builtAt": "2026-11-29T16:23:26Z",
-            "linhas": 20707,
+            "sha256": "6f4d815296cad490b25f5c77fc1b74ad98f957b308e6bff72558d19b3f8d9fd7",
+            "builtAt": "2026-12-06T16:25:18Z",
+            "linhas": 20803,
             "situacao": "atualizada",
-            "copiaDe": "2026-11-30"
+            "copiaDe": "2026-12-07"
         },
         "antt": {
             "url": "https://dados.antt.gov.br/dataset/79d287f4-f5ca-4385-a17c-f61f53831f17/resource/a4b3efa6-55ae-408e-a583-52ddf34e4caf/download/dados-dos-radares10_2026.csv",
             "sha256": "9d5dfb7f46b082a0e8987c3ca2702cc4bceb48636b959084571ca1c705003f3f",
             "lastModified": "2026-11-03T18:05:22.924596",
             "linhas": 1254,
-            "situacao": "atualizada",
+            "situacao": "reaproveitada",
             "copiaDe": "2026-11-09"
         },
         "cetsp": {
@@ -29,30 +29,30 @@
         }
     },
     "contagens": {
-        "total": 19723,
+        "total": 19878,
         "porTipo": {
-            "VELOCIDADE": 18383,
+            "VELOCIDADE": 18570,
             "LOMBADA": 206,
-            "SEMAFORO": 717,
-            "TRECHO": 417,
+            "SEMAFORO": 684,
+            "TRECHO": 418,
             "FAIXA_ONIBUS": 0,
             "RODIZIO": 0,
             "PARADA_FAIXA": 0
         },
         "porFonte": {
-            "OSM": 9664,
-            "PARDAL_ORGAO": 7197,
+            "OSM": 9747,
+            "PARDAL_ORGAO": 7133,
             "ANTT": 1178,
-            "CET_SP": 872,
-            "DNIT": 1381,
-            "INMETRO": 2578
+            "CET_SP": 873,
+            "DNIT": 1428,
+            "INMETRO": 2694
         },
-        "comLimite": 15650,
-        "comSentido": 3320,
-        "trechos": 417
+        "comLimite": 15850,
+        "comSentido": 3335,
+        "trechos": 418
     },
     "fusao": {
-        "pardal": 19796,
+        "pardal": 19962,
         "anttAtivas": 1254,
         "anttCasadas": 995,
         "anttNovas": 259,
@@ -60,8 +60,8 @@
         "cetLinhas": 877,
         "cetGeocodificadas": 676,
         "cetCasadas": 309,
-        "dedupRemovidos": 332,
-        "dedupMantidosSemSentido": 1105,
-        "total": 19723
+        "dedupRemovidos": 343,
+        "dedupMantidosSemSentido": 1137,
+        "total": 19878
     }
 }
